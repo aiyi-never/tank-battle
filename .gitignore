@@ -1,0 +1,9 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# 测试 / 临时文件
+_shot_*.png
+_test_*.html
+_check.js
